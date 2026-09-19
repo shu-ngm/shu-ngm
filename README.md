@@ -2,7 +2,7 @@
 <!-- ライトモート：theme=light, ダークモート：theme=vue-dark  -->
 ## 🏃‍♀️ Activities
 <div align="left"> 
-  <img alt="github stats" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shu-ngm&theme=vue-dark&layout=compact" />
+  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=shu-ngm)](https://github.com/stats-organization/github-stats-extended)
 </div>
 
 <!--
