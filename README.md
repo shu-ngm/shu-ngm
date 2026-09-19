@@ -1,9 +1,6 @@
 ## Hi there 👋
 <!-- ライトモート：theme=light, ダークモート：theme=vue-dark  -->
-## 🏃‍♀️ Activities
-<div align="left"> 
-  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=shu-ngm)](https://github.com/stats-organization/github-stats-extended)
-</div>
+[![Shu's GitHub stats](https://github-stats-extended.vercel.app/api/top-langs/?username=shu-ngm&theme=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **shu-ngm/shu-ngm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
